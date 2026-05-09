@@ -1,0 +1,12 @@
+[project]
+name = "MCM"
+version = "0.0.1"
+requires-python = "==3.14.2"
+dependencies = [
+  "numpy",
+  "scipy",
+  "polars==1.37.1",
+  "plotly==6.5.2",
+  "ipykernel==7.2.0a0",
+  "nbformat==5.10.4",
+]

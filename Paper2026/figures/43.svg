@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1424 723">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: -.07em;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12 {
+        fill: none;
+      }
+
+      .cls-2, .cls-3, .cls-5, .cls-13, .cls-10 {
+        stroke-width: 2px;
+      }
+
+      .cls-2, .cls-3, .cls-6, .cls-7, .cls-9, .cls-11, .cls-12 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2, .cls-11 {
+        stroke: #5db530;
+      }
+
+      .cls-14 {
+        letter-spacing: -.07em;
+      }
+
+      .cls-15 {
+        fill: #41a8e0;
+      }
+
+      .cls-15, .cls-16, .cls-17, .cls-18 {
+        font-family: TimesNewRomanPS-BoldMT, 'Times New Roman';
+        font-size: 28px;
+        font-weight: 700;
+      }
+
+      .cls-19 {
+        font-size: 20px;
+      }
+
+      .cls-19, .cls-20, .cls-21 {
+        font-family: TimesNewRomanPSMT, 'Times New Roman';
+        isolation: isolate;
+      }
+
+      .cls-19, .cls-21 {
+        fill: #333;
+      }
+
+      .cls-22 {
+        fill: #3a99d6;
+      }
+
+      .cls-23 {
+        fill: #5db530;
+      }
+
+      .cls-24 {
+        stroke: #e5e5e5;
+      }
+
+      .cls-20 {
+        font-size: 16px;
+      }
+
+      .cls-25 {
+        fill: #f5c726;
+      }
+
+      .cls-3, .cls-6 {
+        stroke: #f5c726;
+      }
+
+      .cls-26 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-16 {
+        fill: #55b332;
+      }
+
+      .cls-21 {
+        font-size: 22px;
+      }
+
+      .cls-17 {
+        fill: #f5a717;
+      }
+
+      .cls-5, .cls-13 {
+        stroke: #333;
+      }
+
+      .cls-6, .cls-7, .cls-9, .cls-11, .cls-12 {
+        stroke-width: 4px;
+      }
+
+      .cls-7 {
+        stroke: #e83518;
+      }
+
+      .cls-18 {
+        fill: #e7231d;
+      }
+
+      .cls-27 {
+        letter-spacing: -.09em;
+      }
+
+      .cls-8 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-28 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-9 {
+        stroke: #e53010;
+      }
+
+      .cls-29 {
+        fill: #e83518;
+      }
+
+      .cls-10 {
+        stroke: #000;
+        stroke-miterlimit: 2;
+      }
+
+      .cls-12 {
+        stroke: #3a99d6;
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-4" x="71" y="50" width="1303" height="602"/>
+    </clipPath>
+  </defs>
+  <g>
+    <g>
+      <g>
+        <path class="cls-24" d="m139.58,50v602"/>
+        <path class="cls-24" d="m276.74,50v602"/>
+        <path class="cls-24" d="m413.89,50v602"/>
+        <path class="cls-24" d="m551.05,50v602"/>
+        <path class="cls-24" d="m688.21,50v602"/>
+        <path class="cls-24" d="m825.37,50v602"/>
+        <path class="cls-24" d="m962.53,50v602"/>
+        <path class="cls-24" d="m1099.68,50v602"/>
+        <path class="cls-24" d="m1236.84,50v602"/>
+      </g>
+      <g>
+        <path class="cls-24" d="m71,482.98h1303"/>
+        <path class="cls-24" d="m71,309.32h1303"/>
+        <text/>
+      </g>
+    </g>
+    <g class="cls-8">
+      <path class="cls-10" d="m71,156.75l68.58-48.46,68.58-17.82,68.58-6.56,68.58-2.42,137.15-1.21,68.58-.12,137.16-.06,68.58,465.15,68.58,48.46,68.58,17.82,68.58,6.56,68.58,2.42,137.15,1.21,68.58.12,137.16.06"/>
+    </g>
+    <path class="cls-5" d="m69,653h1305"/>
+    <path class="cls-5" d="m70,50v602"/>
+    <g>
+      <path class="cls-13" d="m139.58,654v5"/>
+      <path class="cls-13" d="m276.74,654v5"/>
+      <path class="cls-13" d="m413.89,654v5"/>
+      <path class="cls-13" d="m551.05,654v5"/>
+      <path class="cls-13" d="m688.21,654v5"/>
+      <path class="cls-13" d="m825.37,654v5"/>
+      <path class="cls-13" d="m962.53,654v5"/>
+      <path class="cls-13" d="m1099.68,654v5"/>
+      <path class="cls-13" d="m1236.84,654v5"/>
+      <path class="cls-13" d="m1374,654v5"/>
+      <text class="cls-20" transform="translate(135.58 678.2)"><tspan x="0" y="0">2</tspan></text>
+      <text class="cls-20" transform="translate(272.74 678.2)"><tspan x="0" y="0">4</tspan></text>
+      <text class="cls-20" transform="translate(409.89 678.2)"><tspan x="0" y="0">6</tspan></text>
+      <text class="cls-20" transform="translate(547.05 678.2)"><tspan x="0" y="0">8</tspan></text>
+      <text class="cls-20" transform="translate(680.21 678.2)"><tspan x="0" y="0">10</tspan></text>
+      <text class="cls-20" transform="translate(817.37 678.2)"><tspan x="0" y="0">12</tspan></text>
+      <text class="cls-20" transform="translate(954.53 678.2)"><tspan x="0" y="0">14</tspan></text>
+      <text class="cls-20" transform="translate(1091.68 678.2)"><tspan x="0" y="0">16</tspan></text>
+      <text class="cls-20" transform="translate(1228.84 678.2)"><tspan x="0" y="0">18</tspan></text>
+      <text class="cls-20" transform="translate(1366 678.2)"><tspan x="0" y="0">20</tspan></text>
+    </g>
+    <g>
+      <path class="cls-13" d="m69,482.98h-5"/>
+      <path class="cls-13" d="m69,309.32h-5"/>
+      <path class="cls-13" d="m69,135.66h-5"/>
+      <text class="cls-20" transform="translate(40.8 488.58)"><tspan x="0" y="0">0.5</tspan></text>
+      <text class="cls-20" transform="translate(52.8 314.92)"><tspan x="0" y="0">1</tspan></text>
+      <text class="cls-20" transform="translate(40.8 141.26)"><tspan x="0" y="0">1.5</tspan></text>
+    </g>
+  </g>
+  <g>
+    <text class="cls-21" transform="translate(643.94 25)"><tspan class="cls-27" x="0" y="0">L</tspan><tspan x="11.42" y="0">TE</tspan><tspan class="cls-28" x="38.3" y="0"> </tspan><tspan class="cls-1" x="43.4" y="0">T</tspan><tspan x="55.3" y="0">ail E</tspan><tspan class="cls-28" x="96.23" y="0">f</tspan><tspan x="103.16" y="0">fect</tspan></text>
+    <text class="cls-19" transform="translate(688.7 709.7)"><tspan class="cls-26" x="0" y="0">T</tspan><tspan x="11.51" y="0">ime (s)</tspan></text>
+    <text class="cls-19" transform="translate(19.8 395.15) rotate(-90)"><tspan x="0" y="0">Power (W)</tspan></text>
+  </g>
+  <g>
+    <line class="cls-7" x1="689.06" y1="80.56" x2="835.62" y2="159.96"/>
+    <path class="cls-29" d="m856.85,171.46c-12-1.7-27.81-2.1-39.12.44l15.11-13.45,3.01-20c4.05,10.86,13.02,23.9,21,33.01Z"/>
+  </g>
+  <line class="cls-3" x1="1099.68" y1="621.11" x2="70" y2="620"/>
+  <g>
+    <line class="cls-6" x1="339" y1="620.56" x2="388.15" y2="510.62"/>
+    <path class="cls-25" d="m398,488.58c-.79,12.09.03,27.89,3.41,38.98l-14.56-14.05-20.17-1.48c10.52-4.87,22.84-14.8,31.32-23.45Z"/>
+  </g>
+  <line class="cls-2" x1="689.3" y1="620.56" x2="688.21" y2="80.1"/>
+  <line class="cls-2" x1="697.26" y1="141.47" x2="688.4" y2="176"/>
+  <line class="cls-2" x1="706.03" y1="200.99" x2="689.3" y2="242"/>
+  <line class="cls-2" x1="714.76" y1="260.18" x2="688.75" y2="314.92"/>
+  <line class="cls-2" x1="723.65" y1="320.49" x2="689.3" y2="384.59"/>
+  <line class="cls-2" x1="736" y1="387" x2="687" y2="464"/>
+  <line class="cls-2" x1="743.16" y1="452.83" x2="690" y2="528"/>
+  <line class="cls-2" x1="751.77" y1="511.18" x2="689.24" y2="593"/>
+  <line class="cls-2" x1="769.98" y1="554.57" x2="716.58" y2="620.56"/>
+  <line class="cls-2" x1="801.45" y1="576.81" x2="763.24" y2="622.34"/>
+  <line class="cls-2" x1="839.27" y1="597.32" x2="815.08" y2="622.06"/>
+  <line class="cls-2" x1="893.95" y1="611.53" x2="882" y2="620.88"/>
+  <g>
+    <line class="cls-11" x1="722.5" y1="451" x2="841.68" y2="374.54"/>
+    <path class="cls-23" d="m862,361.5c-7.28,9.68-15.26,23.34-18.5,34.47l-4.48-19.73-16.06-12.29c11.47,1.69,27.21.14,39.05-2.45Z"/>
+  </g>
+  <line class="cls-12" x1="688.21" y1="654" x2="1099.68" y2="654"/>
+  <line class="cls-2" x1="867.12" y1="604.56" x2="852" y2="620.56"/>
+  <g>
+    <line class="cls-12" x1="928" y1="654" x2="1059.03" y2="550.93"/>
+    <path class="cls-22" d="m1078,536c-6.32,10.34-12.95,24.7-15.11,36.09l-6.35-19.21-17.17-10.69c11.58.59,27.1-2.48,38.63-6.19Z"/>
+  </g>
+  <text class="cls-18" transform="translate(743.28 198.01)"><tspan x="0" y="0">Data</tspan><tspan class="cls-28" x="57.54" y="0"> </tspan><tspan class="cls-14" x="64.04" y="0">T</tspan><tspan x="80.64" y="0">ransmission Stop Point</tspan></text>
+  <circle class="cls-9" cx="688.75" cy="80.39" r="23.75"/>
+  <text class="cls-16" transform="translate(792.25 349.27)"><tspan class="cls-27" x="0" y="0">T</tspan><tspan x="16.11" y="0">ail Powe</tspan><tspan class="cls-28" x="116.42" y="0">r</tspan><tspan x="128.34" y="0" xml:space="preserve"> Loss</tspan></text>
+  <text class="cls-15" transform="translate(989.86 529.12)"><tspan x="0" y="0">Relaxation</tspan><tspan class="cls-28" x="129.1" y="0" xml:space="preserve"> T</tspan><tspan x="153.77" y="0">ime</tspan></text>
+  <text class="cls-17" transform="translate(293 480.43)"><tspan x="0" y="0">Baseline Powe</tspan><tspan class="cls-28" x="170.31" y="0">r</tspan><tspan x="182.23" y="0" xml:space="preserve"> Consumption</tspan></text>
+</svg>

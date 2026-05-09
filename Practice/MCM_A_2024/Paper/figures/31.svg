@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- 由 Microsoft Visio, SVG Export 生成 思维导图.svg Page-1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="11.6929in" height="8.26772in"
+		viewBox="0 0 841.89 595.276" xml:space="preserve" color-interpolation-filters="sRGB" class="st10">
+	<v:documentProperties v:langID="2052" v:metric="true" v:viewMarkup="false">
+		<v:userDefs>
+			<v:ud v:nameU="msvSubprocessMaster" v:prompt="" v:val="VT4(Rectangle)"/>
+			<v:ud v:nameU="msvNoAutoConnect" v:val="VT0(1):26"/>
+		</v:userDefs>
+	</v:documentProperties>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#f6c6ac;stroke:#0d4964;stroke-width:0.25}
+		.st2 {fill:#000000;font-family:Times New Roman;font-size:1.5em;font-weight:bold}
+		.st3 {font-size:1em}
+		.st4 {stroke:#156082;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st5 {stroke:#4ea72e;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st6 {fill:#a0dff8;stroke:#0d4964;stroke-width:0.25}
+		.st7 {fill:#000000;font-family:Times New Roman;font-size:1.33333em;font-weight:bold}
+		.st8 {fill:none;stroke:none;stroke-width:0.25}
+		.st9 {fill:#0d4964;font-family:Times New Roman;font-size:1.5em;font-weight:bold}
+		.st10 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<v:userDefs>
+			<v:ud v:nameU="msvThemeOrder" v:val="VT0(0):26"/>
+		</v:userDefs>
+		<title>页-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<v:layer v:name="连接线" v:index="0"/>
+		<v:layer v:name="流程图" v:index="1"/>
+		<g id="shape2-1" v:mID="2" v:groupContext="shape" transform="translate(35.1496,-450.273)">
+			<title>矩形</title>
+			<desc>Sex determination function</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="67.4646" cy="559.843" width="134.93" height="70.8661"/>
+			<rect x="0" y="524.409" width="134.929" height="70.8661" class="st1"/>
+			<text x="56.21" y="543.64" class="st2" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Sex <tspan x="12.97"
+						dy="1.2em" class="st3">determination </tspan><tspan x="35.46" dy="1.2em" class="st3">function </tspan> </text>		</g>
+		<g id="shape5-6" v:mID="5" v:groupContext="shape" transform="translate(35.1496,-333.071)">
+			<title>矩形.5</title>
+			<desc>Juvenile Maturation Function</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="67.4646" cy="559.843" width="134.93" height="70.8661"/>
+			<rect x="0" y="524.409" width="134.929" height="70.8661" class="st1"/>
+			<text x="35.46" y="543.64" class="st2" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Juvenile <tspan
+						x="22.97" dy="1.2em" class="st3">Maturation </tspan><tspan x="32.96" dy="1.2em" class="st3">Function</tspan></text>		</g>
+		<g id="shape6-11" v:mID="6" v:groupContext="shape" transform="translate(35.1496,-215.869)">
+			<title>矩形.6</title>
+			<desc>Reproduction function</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="67.4646" cy="559.843" width="134.93" height="70.8661"/>
+			<rect x="0" y="524.409" width="134.929" height="70.8661" class="st1"/>
+			<text x="14.46" y="554.44" class="st2" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Reproduction <tspan
+						x="35.46" dy="1.2em" class="st3">function</tspan></text>		</g>
+		<g id="shape8-15" v:mID="8" v:groupContext="shape" transform="translate(170.079,-368.504)">
+			<title>直线</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M0 595.28 L42.52 595.28" class="st4"/>
+		</g>
+		<g id="shape9-18" v:mID="9" v:groupContext="shape" transform="translate(170.079,-251.302)">
+			<title>直线.9</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M0 595.28 L42.52 595.28" class="st4"/>
+		</g>
+		<g id="shape10-21" v:mID="10" v:groupContext="shape" transform="translate(807.874,226.772) rotate(90)">
+			<title>直线.10</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M0 595.28 L117.2 595.28" class="st4"/>
+		</g>
+		<g id="shape11-24" v:mID="11" v:groupContext="shape" transform="translate(212.598,-309.903)">
+			<title>直线.11</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M0 595.28 L35.98 595.28" class="st4"/>
+		</g>
+		<g id="shape13-27" v:mID="13" v:groupContext="shape" transform="translate(248.577,-274.47)">
+			<title>矩形.13</title>
+			<desc>Larval dynamics equation</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="67.4646" cy="559.843" width="134.93" height="70.8661"/>
+			<rect x="0" y="524.409" width="134.929" height="70.8661" class="st1"/>
+			<text x="41.47" y="543.64" class="st2" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Larval <tspan
+						x="30.96" dy="1.2em" class="st3">dynamics </tspan><tspan x="33.96" dy="1.2em" class="st3">equation</tspan></text>		</g>
+		<g id="shape17-32" v:mID="17" v:groupContext="shape" transform="translate(383.506,-309.903)">
+			<title>直线.17</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M0 595.28 L24.25 595.28" class="st4"/>
+		</g>
+		<g id="shape30-35" v:mID="30" v:groupContext="shape" transform="translate(168.713,-485.704) rotate(-0.131412)">
+			<title>直线.30</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M0 595.28 L237.67 595.28" class="st4"/>
+		</g>
+		<g id="shape31-38" v:mID="31" v:groupContext="shape" transform="translate(-187.523,285.372) rotate(-90)">
+			<title>直线.31</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M0 595.28 L176.35 595.28" class="st4"/>
+		</g>
+		<g id="shape32-41" v:mID="32" v:groupContext="shape" transform="translate(407.753,-398.077)">
+			<title>直线.32</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M0 595.28 L45.79 595.28" class="st4"/>
+		</g>
+		<g id="shape33-44" v:mID="33" v:groupContext="shape" transform="translate(453.543,-362.644)">
+			<title>矩形.33</title>
+			<desc>Equations of motion for adult bodies</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="67.4646" cy="559.843" width="134.93" height="70.8661"/>
+			<rect x="0" y="524.409" width="134.929" height="70.8661" class="st1"/>
+			<text x="18.7" y="543.64" class="st2" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Equations of <tspan
+						x="4.46" dy="1.2em" class="st3">motion for adult </tspan><tspan x="42.96" dy="1.2em" class="st3">bodies</tspan></text>		</g>
+		<g id="shape34-49" v:mID="34" v:groupContext="shape" transform="translate(1116.28,232.632) rotate(90)">
+			<title>直线.34</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M0 595.28 L118.43 595.28" class="st5"/>
+		</g>
+		<g id="shape144-52" v:mID="144" v:groupContext="shape" transform="translate(322.168,-244.216)">
+			<title>直线.144</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M0 595.28 L198.84 595.28" class="st5"/>
+		</g>
+		<g id="shape147-55" v:mID="147" v:groupContext="shape" transform="translate(917.444,351.06) rotate(90)">
+			<title>直线.147</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M0 595.28 L69.78 595.28" class="st5"/>
+		</g>
+		<g id="shape148-58" v:mID="148" v:groupContext="shape" transform="translate(521.008,-244.216)">
+			<title>直线.148</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M0 595.28 L207.82 595.28" class="st5"/>
+		</g>
+		<g id="shape149-61" v:mID="149" v:groupContext="shape" transform="translate(1116.28,351.06) rotate(90)">
+			<title>直线.149</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M0 595.28 L69.78 595.28" class="st5"/>
+		</g>
+		<g id="shape150-64" v:mID="150" v:groupContext="shape" transform="translate(1324.11,351.06) rotate(90)">
+			<title>直线.150</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M0 595.28 L66.51 595.28" class="st5"/>
+		</g>
+		<g id="shape151-67" v:mID="151" v:groupContext="shape" transform="translate(254.704,-103.574)">
+			<title>矩形.151</title>
+			<desc>Juvenile Lamprey Food Resource Regulation</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="67.4646" cy="559.843" width="134.93" height="70.8661"/>
+			<rect x="0" y="524.409" width="134.929" height="70.8661" class="st6"/>
+			<text x="5.47" y="545.44" class="st7" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Juvenile Lamprey <tspan
+						x="16.59" dy="1.2em" class="st3">Food Resource </tspan><tspan x="30.13" dy="1.2em" class="st3">Regulation</tspan></text>		</g>
+		<g id="shape152-72" v:mID="152" v:groupContext="shape" transform="translate(453.543,-103.574)">
+			<title>矩形.152</title>
+			<desc>Adult sea lamprey host dynamic regulation</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="67.4646" cy="559.843" width="134.93" height="70.8661"/>
+			<rect x="0" y="524.409" width="134.929" height="70.8661" class="st6"/>
+			<text x="4.8" y="545.44" class="st7" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Adult sea lamprey <tspan
+						x="21.9" dy="1.2em" class="st3">host dynamic </tspan><tspan x="32.36" dy="1.2em" class="st3">regulation</tspan></text>		</g>
+		<g id="shape153-77" v:mID="153" v:groupContext="shape" transform="translate(661.366,-106.844)">
+			<title>矩形.153</title>
+			<desc>Predator Dynamics Regulation</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="67.4646" cy="559.843" width="134.93" height="70.8661"/>
+			<rect x="0" y="524.409" width="134.929" height="70.8661" class="st6"/>
+			<text x="36.81" y="545.44" class="st7" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Predator <tspan
+						x="33.69" dy="1.2em" class="st3">Dynamics </tspan><tspan x="30.13" dy="1.2em" class="st3">Regulation</tspan></text>		</g>
+		<g id="shape154-82" v:mID="154" v:groupContext="shape" transform="translate(514.488,-283.465)">
+			<title>工作表.154</title>
+			<desc>Substitute into</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="75.8268" cy="576.283" width="151.66" height="37.9843"/>
+			<rect x="0" y="557.291" width="151.654" height="37.9843" class="st8"/>
+			<text x="19.56" y="581.68" class="st9" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Substitute into</text>		</g>
+		<g id="shape158-85" v:mID="158" v:groupContext="shape" transform="translate(259.37,-445.366)">
+			<title>工作表.158</title>
+			<desc>Substitute into</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="75.8268" cy="576.283" width="151.66" height="37.9843"/>
+			<rect x="0" y="557.291" width="151.654" height="37.9843" class="st8"/>
+			<text x="19.56" y="581.68" class="st9" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Substitute into</text>		</g>
+	</g>
+</svg>
